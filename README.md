@@ -2,7 +2,7 @@
 
 Backend API for CollabDocs, a simplified Notion/Google Docs. Users create workspaces, invite collaborators with roles, write versioned documents, leave threaded comments and tag documents. Every document change is recorded in an audit log. Built with Django, Django REST Framework and PostgreSQL. Postman is the client.
 
-**Demo video:** _add your Loom / Google Drive link here_
+**Demo video:** https://drive.google.com/file/d/1ZzbTGgESxqS2QEjvkTopPPrD6W0aUDWV/view?usp=drive_link
 
 ---
 
